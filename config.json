@@ -1,0 +1,18 @@
+{
+    "wake_word": "ассистент",
+    "input_device": null,
+    "output_device": null,
+    "models": {
+        "stt": "models/vosk_model",
+        "emotion": "models/emotion_model.onnx",
+        "tts": "models/vits_model.pt"
+    },
+    "hotkeys": {
+        "listen": "ctrl+shift+l",
+        "quit": "ctrl+shift+q"
+    },
+    "latency": {
+        "vad_threshold": 0.5,
+        "silence_timeout": 1.5
+    }
+}
